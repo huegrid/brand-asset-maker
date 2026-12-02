@@ -27,7 +27,7 @@ No scripts? Do each step yourself, in the folder. Whenever a step makes a post i
 1. Run `npm run doctor -- --json`. It lists exactly what is missing. Ask only about those items. Never ask a question the doctor did not raise.
 2. **Copy, never paraphrase.** Values supplied by the brand (hex codes, font names, wordmark spelling, lines of copy) go in verbatim with `status: locked` and `source: "supplied by <who/where>"`.
    **Read, not said.** An answer written as `#xxxxxx (read from logo.svg)` was read from a file, not stated by the owner. It goes in as `status: derived` with `source: "read from logo.svg"`. Only a value the owner states is `locked`.
-3. **Fonts** follow the policy in `CLAUDE.md` → Contracts → Fonts, in order:
+3. **Fonts** follow the policy in the spec (`docs/spec.md`, or `SPEC.md` in BAM) → Contracts → Fonts, in order:
    - files present in `brand/fonts/` → record `source: files` in `brand/fonts.md`, write `brand/fonts.css`;
    - a named free font → record `source: free` with name, license, URL, then `npm run fonts` to fetch;
    - neither → propose up to three pairs from the OFL shortlist in `workshop/fonts-shortlist.md` (display + body, licence and source link given), each with one sentence tying it to the brand context, wait for a choice, record `source: suggested` with the names, OFL 1.1 and the links, mark the family `derived` (we guessed). A font off the list only after you have read its licence file.

@@ -38,7 +38,7 @@ No scripts? Do each step yourself, in the folder. Whenever a step makes a post i
    3. "Do you want something new?" → `designer`: write a gap note (`workshop/gap-note.md`) and stop.
    Alongside question 1, when the post is readable and in the brand's own colours, fonts and words but feels wrong: "Does it say something else about who you are?" A yes points at `expression`. So does an answer on the sheet's scales that disagrees with the measurement, and an expression note (your call) the owner wants changed.
    The answers are the participant's map, not the decision. The ladder decides the kind; where the two seem to disagree, ask the ladder in order and write down why.
-3. **Triage** to one of the eight kinds (`CLAUDE.md` → Feedback). **Precedence:** utility first ("works for anyone": can people see and read it?), then brand ("looks like you"), then expression ("says who you are"). A utility or brand fix wins even when it moves the post away from the owner's words; expression never loosens a check or bends a brand value. Ask yourself in order:
+3. **Triage** to one of the eight kinds (the spec → Feedback: `docs/spec.md`, or `SPEC.md` in BAM). **Precedence:** utility first ("works for anyone": can people see and read it?), then brand ("looks like you"), then expression ("says who you are"). A utility or brand fix wins even when it moves the post away from the owner's words; expression never loosens a check or bends a brand value. Ask yourself in order:
    - Is it wrong everywhere the value appears? → `token`
    - Does it look right but say the wrong thing? → `voice`
    - Did something that must never move, move? → `locked`
