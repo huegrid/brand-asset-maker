@@ -28,7 +28,7 @@ Only `brand-folder.md` and `logo.svg` must be there. Leave out any folder you ha
 
 These are the ten intake questions, word for word. Answer in your own words; your agent copies your answers exactly.
 
-Questions 1, 2 and 4 are required. A blank answer is not a problem: the agent guesses, and every guess is marked **we guessed** until you pick a post that uses it.
+Questions 1, 2 and 4 are required. A blank answer is not a problem: the agent guesses, and every guess is marked **Claude assumed** until you pick a post that uses it.
 
 **1. Logo and wordmark** (required) \
 "Which file is the logo? SVG preferred. Is there a text wordmark, and how is it spelled and cased?" \
@@ -37,13 +37,13 @@ Answer:
 
 **2. Primary colour** (required) \
 "What is the primary brand color, as a hex code?" \
-If you do not know the hex, say "take it from my logo": the assistant reads it from the file and writes it like this: `#xxxxxx (read from logo.svg)`. A colour read from a file lands as "we guessed" until you pick a post that uses it. \
+If you do not know the hex, say "take it from my logo": the assistant reads it from the file and writes it like this: `#xxxxxx (read from logo.svg)`. A colour read from a file lands as "Claude assumed" until you pick a post that uses it. \
 Answer:
 
 **3. Fonts** \
 "Do you have font files, or a free font you already use? If neither, I will suggest three." \
 Attach only font files you are licensed to use, with the licence name. \
-If blank: the agent suggests three free fonts, you pick one, and it is marked "we guessed". \
+If blank: the agent suggests three free fonts, you pick one, and it is marked "Claude assumed". \
 Answer:
 
 **4. Who it is for** (required) \
@@ -52,12 +52,12 @@ Answer:
 
 **5. How it sounds** \
 "Three words for how the brand sounds." \
-If blank: the agent guesses three words from your other answers and marks them "we guessed". \
+If blank: the agent guesses three words from your other answers and marks them "Claude assumed". \
 Answer:
 
 **6. Never say** \
 "One thing the brand must never claim or say." \
-If blank: the agent guesses from your other answers and marks it "we guessed". \
+If blank: the agent guesses from your other answers and marks it "Claude assumed". \
 Answer:
 
 **7. Your posts, layouts and guides** \
@@ -84,17 +84,17 @@ This is how the brand looks, not how it sounds (question 5). The agent measures 
 If blank: posts are checked only for being readable and on-brand. Nothing reads what they say about your character until you give the words. \
 Answer:
 
-Nothing else. A deck, a brand book or a website link can be attached as reference, but the agent reads only the form and the files it asks for. Anything it takes from elsewhere is marked we guessed.
+Nothing else. A deck, a brand book or a website link can be attached as reference, but the agent reads only the form and the files it asks for. Anything it takes from elsewhere is marked Claude assumed.
 
 ## What your agent writes
 
 ```
 brand/
   BRAND.md          one page, values copied from the files below, never paraphrased;
-                    every value marked you said or we guessed
+                    every value marked confirmed or Claude assumed
   tokens.css        --brand-* tokens
-  locked.json       every token, asset and font marked you said (locked) or
-                    we guessed (derived), and where it came from
+  locked.json       every token, asset and font marked confirmed (locked) or
+                    Claude assumed (derived), and where it came from
   fonts.md          which font policy path applies and why
   fonts.css         @font-face rules
   voice.md          tone words, approved lines, never-claims
@@ -115,4 +115,4 @@ feedback/           the breaks you named and the gap notes you wrote
 rules/decisions.md  one dated line per decision you made
 ```
 
-Every value marked **we guessed** (`status: derived` in `locked.json`) is a question the brand has not answered yet. That list is the first thing to take back to whoever owns the brand.
+Every value marked **Claude assumed** (`status: derived` in `locked.json`) is a question the brand has not answered yet. That list is the first thing to take back to whoever owns the brand.

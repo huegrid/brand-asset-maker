@@ -15,10 +15,10 @@ Each "no" points at the skill or file that covers it. Fix the file, not the chec
 
 Open `brand/BRAND.md` and `brand/locked.json`.
 
-- [ ] Every colour in `BRAND.md` says **you said** or **we guessed**.
-- [ ] Every typeface and weight says **you said** or **we guessed**.
-- [ ] The logo file, and the reversed logo if you have one, say **you said** or **we guessed**.
-- [ ] Each status in `BRAND.md` matches `locked.json` (you said = `locked`, we guessed = `derived`).
+- [ ] Every colour in `BRAND.md` says **confirmed** or **Claude assumed**.
+- [ ] Every typeface and weight says **confirmed** or **Claude assumed**.
+- [ ] The logo file, and the reversed logo if you have one, say **confirmed** or **Claude assumed**.
+- [ ] Each status in `BRAND.md` matches `locked.json` (confirmed = `locked`, Claude assumed = `derived`).
 - [ ] Count them: values in `BRAND.md`: ____ · values with a status: ____ . The two numbers are the same.
 
 ## 2. No raw values in the layouts (spec: Template)

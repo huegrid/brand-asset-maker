@@ -36,7 +36,7 @@ You need the files and, for measuring, a browser. Without a browser, skip step 2
    ```json
    { "contractVersion": "1.6", "words": [ { "word": "simple", "status": "locked", "source": "intake question 10" } ], "faces": {}, "prefer": {} }
    ```
-   `locked` means the owner said it (you said). A word you drafted from other answers is `derived` (we guessed) until the owner confirms it. Look each word up in the map: it must be a scale's word, one of its synonyms, or a combination's word. If it is on none, do not guess. Ask: "Is *crafted* closer to *raw* or to *precise* for you?" If the owner names the kind of display typeface (a script, a calligraphic face, a brush face), write it under `faces.display.class`; those classes cannot be measured.
+   `locked` means the owner said it (confirmed). A word you drafted from other answers is `derived` (Claude assumed) until the owner confirms it. Look each word up in the map: it must be a scale's word, one of its synonyms, or a combination's word. If it is on none, do not guess. Ask: "Is *crafted* closer to *raw* or to *precise* for you?" If the owner names the kind of display typeface (a script, a calligraphic face, a brush face), write it under `faces.display.class`; those classes cannot be measured.
 
 2. **Measure** (Bring and Pick). Open a post's HTML in a browser (Playwright, or Chrome's console), wait for the fonts, then run the whole of `archetypes/_shared/expression-measure.js` and call it:
    ```js
@@ -65,7 +65,7 @@ You need the files and, for measuring, a browser. Without a browser, skip step 2
    - **Report.** For a post that reads the other way from a layout word, write: "This layout should come across confident; this post reads quiet (…). A brand call, not a failure." Ask the layout's scales first on the sheet. The five points are the degree as the owner sees it: 1 or 5 is very, 2 or 4 a little to clearly, 3 neither.
 
 6. **The Expression section of `BRAND.md`** (Bring, after Encode's five sections). Copy, never paraphrase, from `brand/expression.json`:
-   - each word, with **you said** or **we guessed**, and how strongly (or "not set: ask");
+   - each word, with **confirmed** or **Claude assumed**, and how strongly (or "not set: ask");
    - what the brand file says on its scale, what the past posts say, and what the last sheet says;
    - every mismatch, in the plain line of step 5;
    - the display face's class and whether the owner said it or it was measured;
@@ -76,11 +76,11 @@ You need the files and, for measuring, a browser. Without a browser, skip step 2
 
 ## Exit criterion
 
-Every word is on the map and marked you said or we guessed. Every post on the sheet has an expression line (measured, or "not measured"). Every mismatch was shown to the owner. `BRAND.md` has its Expression section.
+Every word is on the map and marked confirmed or Claude assumed. Every post on the sheet has an expression line (measured, or "not measured"). Every mismatch was shown to the owner. `BRAND.md` has its Expression section.
 
 ## Never do
 
-- Never make up a brand's character. Ask for the words; mark drafted ones we guessed.
+- Never make up a brand's character. Ask for the words; mark drafted ones Claude assumed.
 - Never fail a post for expression, and never let a preference override a utility or brand check.
 - Never edit a post, shrink or recolour anything, or add an element to make a post read as a word.
 - Never add a map row without marking it research (with a source from `docs/design/system/visual/sources.md`) or practice.

@@ -28,6 +28,6 @@ This folder is Brand Asset Maker (BAM), the part of BAM master that participants
 - When a request fits no layout, write a gap note with `workshop/gap-note.md` and stop.
 - If the owner gave character words (intake question 10), read `skills/bam--expression.md`: measure what each post says about the brand's character and show every mismatch. It is always the owner's call, never a must fix; a post must be readable and in the brand first.
 - Never hand-edit an image.
-- Never invent a brand value. Ask the owner. If you must guess, mark the value "we guessed" (`derived`).
+- Never invent a brand value. Ask the owner. If you must guess, mark the value "Claude assumed" (`derived`).
 
 Licensed CC BY-NC-SA 4.0. See `LICENSE.md`.

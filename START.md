@@ -13,7 +13,7 @@ You are setting up Brand Asset Maker (BAM) for me, so you can make on-brand post
    - CSS: a comment on the line, /* source: brand/sources/<file> p.N */ or /* source: <url> */
    - JSON: a "source" field (locked.json already has one per token)
    - Markdown: a line like Source: [name](sources/<file>)
-   If something is not in my sources, ask me, and mark the answer "we guessed" (derived) until I confirm it. Never invent a brand value.
+   If something is not in my sources, ask me, and mark the answer "Claude assumed" (derived) until I confirm it. Never invent a brand value.
 
 4. Commit the brand/ folder and push it to my fork.
 

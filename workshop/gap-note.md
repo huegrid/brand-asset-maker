@@ -56,7 +56,7 @@ One of these three, and only one.
 (a) More context from the owner: the questions, one per line.
 
 (b) A new value in the brand file: the token or file, what it is for, and which scheme or layout reads it.
-    The owner supplies it; until then it is "we guessed" at best, never invented.
+    The owner supplies it; until then it is "Claude assumed" at best, never invented.
 
 (c) A new layout to define. A spec needs:
     - Slots, each with a role (`h1`, `h2`, `h3`, `body`, `label`, `data-snippet`) and a budget (words, characters).

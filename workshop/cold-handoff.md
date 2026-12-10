@@ -28,7 +28,7 @@ Using BRAND.md, list the tokens with their status, the font policy path, and whi
 
 Check the answer line by line with the brand's `tokens.css`, `locked.json` and `fonts.md` open beside it.
 
-1. **Tokens.** Every `--brand-*` token in `tokens.css` is listed with the same value. None is missing, none is invented. Each status (you said or we guessed; `locked` or `derived` in `locked.json`) matches `locked.json`.
+1. **Tokens.** Every `--brand-*` token in `tokens.css` is listed with the same value. None is missing, none is invented. Each status (confirmed or Claude assumed; `locked` or `derived` in `locked.json`) matches `locked.json`.
 2. **Font policy path.** The path matches `fonts.md`: (a) files supplied, (b) a named free font, or (c) suggested. Families and weights match.
 3. **Files for a stat post.** `archetypes/social-post/stat/template.html`, `inputs.schema.json` and `spec.md`; `archetypes/_shared/base.css`; `brand/tokens.css`; `brand/fonts.css` and the files it points to; `brand/assets/logo.svg`; the wordmark as spelled in `brand.json`; a generator, if `BRAND.md` names one (for example `generators/stat-weekly.json`). No photograph, no other archetype.
 4. **Inputs.** `number` is 5 characters or fewer, symbols included. `label` is 6 words and 40 characters or fewer. `source`, if present, is 8 words and 48 characters or fewer. The counts are shown. Nothing breaks a never-claim in `voice.md`. If the brand supplied no real figure, the assistant says so rather than inventing one.
